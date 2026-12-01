@@ -1,0 +1,170 @@
+11:20:19 PHASE refs [] load 6.77783203125
+11:20:20 PHASE done refs []
+11:20:34 PHASE first ['o3', 's', '1'] load 7.57763671875
+11:20:36 ROW {"phase": "first", "opt": "o3", "size": "s", "run": 1, "build_ms": 76, "delivery_ms": 240, "pod_ms": 876, "pull_ms": null, "total_ms": 1117, "ctrd_base_kib": 447568, "ctrd_after_kib": 464392, "ctrd_delta_kib": 16824, "load_start": 7.58, "ts": "11:20:36", "load1": 7.58}
+11:20:36 PHASE done first ['o3', 's', '1']
+11:20:36 PHASE first ['o2', 's', '1'] load 7.57763671875
+11:20:42 ROW {"phase": "first", "opt": "o2", "size": "s", "run": 1, "build_ms": 52, "delivery_ms": 197, "pod_ms": 1012, "pull_ms": 136.0, "total_ms": 1209, "ctrd_base_kib": 447836, "ctrd_after_kib": 464604, "ctrd_delta_kib": 16768, "load_start": 7.29, "layers_pushed": 4, "layers_existing": 0, "registry_kib": 6116, "ts": "11:20:42", "load1": 7.29}
+11:20:42 PHASE done first ['o2', 's', '1']
+11:20:55 PHASE first ['o3', 's', '3'] load 6.56787109375
+11:20:57 ROW {"phase": "first", "opt": "o3", "size": "s", "run": 1, "build_ms": 84, "delivery_ms": 344, "pod_ms": 577, "pull_ms": null, "total_ms": 921, "ctrd_base_kib": 447832, "ctrd_after_kib": 464568, "ctrd_delta_kib": 16736, "load_start": 6.57, "ts": "11:20:57", "load1": 6.57}
+11:20:59 ROW {"phase": "first", "opt": "o3", "size": "s", "run": 2, "build_ms": 55, "delivery_ms": 181, "pod_ms": 609, "pull_ms": null, "total_ms": 789, "ctrd_base_kib": 458620, "ctrd_after_kib": 464708, "ctrd_delta_kib": 6088, "load_start": 6.57, "ts": "11:20:59", "load1": 6.28}
+11:21:01 ROW {"phase": "first", "opt": "o3", "size": "s", "run": 3, "build_ms": 62, "delivery_ms": 198, "pod_ms": 577, "pull_ms": null, "total_ms": 775, "ctrd_base_kib": 458756, "ctrd_after_kib": 464828, "ctrd_delta_kib": 6072, "load_start": 6.28, "ts": "11:21:01", "load1": 6.28}
+11:21:01 PHASE done first ['o3', 's', '3']
+11:21:01 PHASE incr ['o3', 's', '3'] load 6.28173828125
+11:21:02 ROW {"phase": "incr", "opt": "o3", "size": "s", "run": 1, "build_ms": 74, "delivery_ms": 149, "pod_ms": 558, "pull_ms": null, "total_ms": 708, "ctrd_before_kib": 464820, "ctrd_after_kib": 465040, "ctrd_delta_kib": 220, "last_layer": "sha256:eb1a7564e5a1", "load_start": 6.28, "ts": "11:21:02", "load1": 6.28}
+11:21:03 ROW {"phase": "incr", "opt": "o3", "size": "s", "run": 2, "build_ms": 52, "delivery_ms": 159, "pod_ms": 540, "pull_ms": null, "total_ms": 699, "ctrd_before_kib": 465036, "ctrd_after_kib": 465184, "ctrd_delta_kib": 148, "last_layer": "sha256:8168791e9a78", "load_start": 6.28, "ts": "11:21:03", "load1": 6.28}
+11:21:04 ROW {"phase": "incr", "opt": "o3", "size": "s", "run": 3, "build_ms": 56, "delivery_ms": 139, "pod_ms": 574, "pull_ms": null, "total_ms": 713, "ctrd_before_kib": 465180, "ctrd_after_kib": 465416, "ctrd_delta_kib": 236, "last_layer": "sha256:f3f2c3f089ed", "load_start": 6.26, "ts": "11:21:04", "load1": 6.26}
+11:21:04 PHASE done incr ['o3', 's', '3']
+11:21:05 PHASE first ['o2', 's', '3'] load 6.2587890625
+11:21:10 ROW {"phase": "first", "opt": "o2", "size": "s", "run": 1, "build_ms": 69, "delivery_ms": 225, "pod_ms": 808, "pull_ms": 136.0, "total_ms": 1034, "ctrd_base_kib": 448604, "ctrd_after_kib": 465340, "ctrd_delta_kib": 16736, "load_start": 6.16, "layers_pushed": 4, "layers_existing": 0, "registry_kib": 6112, "ts": "11:21:10", "load1": 6.16}
+11:21:16 ROW {"phase": "first", "opt": "o2", "size": "s", "run": 2, "build_ms": 57, "delivery_ms": 287, "pod_ms": 885, "pull_ms": 202.0, "total_ms": 1172, "ctrd_base_kib": 448716, "ctrd_after_kib": 465480, "ctrd_delta_kib": 16764, "load_start": 6.15, "layers_pushed": 4, "layers_existing": 0, "registry_kib": 6116, "ts": "11:21:16", "load1": 6.15}
+11:21:21 ROW {"phase": "first", "opt": "o2", "size": "s", "run": 3, "build_ms": 59, "delivery_ms": 494, "pod_ms": 866, "pull_ms": 175.0, "total_ms": 1361, "ctrd_base_kib": 459640, "ctrd_after_kib": 465680, "ctrd_delta_kib": 6040, "load_start": 8.22, "layers_pushed": 4, "layers_existing": 0, "registry_kib": 6116, "ts": "11:21:21", "load1": 8.22}
+11:21:21 PHASE done first ['o2', 's', '3']
+11:21:21 PHASE incr ['o2', 's', '3'] load 8.21533203125
+11:21:23 ROW {"phase": "incr", "opt": "o2", "size": "s", "run": 1, "build_ms": 75, "delivery_ms": 168, "pod_ms": 604, "pull_ms": 47.0, "total_ms": 772, "ctrd_before_kib": 465680, "ctrd_after_kib": 465920, "ctrd_delta_kib": 240, "last_layer": "sha256:0620f99f91ad", "load_start": 8.22, "layers_pushed": 2, "layers_existing": 2, "registry_delta_kib": 88, "ts": "11:21:23", "load1": 8.22}
+11:21:24 ROW {"phase": "incr", "opt": "o2", "size": "s", "run": 2, "build_ms": 52, "delivery_ms": 103, "pod_ms": 631, "pull_ms": 57.0, "total_ms": 734, "ctrd_before_kib": 465920, "ctrd_after_kib": 466148, "ctrd_delta_kib": 228, "last_layer": "sha256:35bb271badbe", "load_start": 8.22, "layers_pushed": 2, "layers_existing": 2, "registry_delta_kib": 88, "ts": "11:21:24", "load1": 7.96}
+11:21:25 ROW {"phase": "incr", "opt": "o2", "size": "s", "run": 3, "build_ms": 53, "delivery_ms": 131, "pod_ms": 607, "pull_ms": 41.0, "total_ms": 739, "ctrd_before_kib": 466148, "ctrd_after_kib": 466376, "ctrd_delta_kib": 228, "last_layer": "sha256:d644bc024b51", "load_start": 7.96, "layers_pushed": 2, "layers_existing": 2, "registry_delta_kib": 88, "ts": "11:21:25", "load1": 7.96}
+11:21:25 PHASE done incr ['o2', 's', '3']
+11:21:26 PHASE first ['o3', 'm', '3'] load 7.95751953125
+11:21:40 PHASE purge [] load 8.0419921875
+11:21:41 PHASE done purge []
+11:21:58 PHASE purge [] load 7.0595703125
+11:21:59 PHASE done purge []
+11:21:59 PHASE first ['o3', 's', '2'] load 6.814453125
+11:22:01 ROW {"phase": "first", "opt": "o3", "size": "s", "run": 1, "build_ms": 49, "delivery_ms": 252, "pod_ms": 615, "pull_ms": null, "total_ms": 866, "ctrd_base_kib": 448740, "ctrd_after_kib": 465472, "ctrd_delta_kib": 16732, "load_start": 6.81, "ts": "11:22:01", "load1": 6.81}
+11:22:04 ROW {"phase": "first", "opt": "o3", "size": "s", "run": 2, "build_ms": 52, "delivery_ms": 229, "pod_ms": 553, "pull_ms": null, "total_ms": 782, "ctrd_base_kib": 448744, "ctrd_after_kib": 465480, "ctrd_delta_kib": 16736, "load_start": 6.81, "ts": "11:22:04", "load1": 6.43}
+11:22:04 PHASE done first ['o3', 's', '2']
+11:22:08 PHASE first ['o3', 's', '3'] load 6.4287109375
+11:22:11 ROW {"phase": "first", "opt": "o3", "size": "s", "run": 1, "build_ms": 67, "delivery_ms": 230, "pod_ms": 544, "pull_ms": null, "total_ms": 775, "ctrd_base_kib": 448752, "ctrd_after_kib": 465488, "ctrd_delta_kib": 16736, "load_start": 6.23, "ts": "11:22:11", "load1": 6.23}
+11:22:14 ROW {"phase": "first", "opt": "o3", "size": "s", "run": 2, "build_ms": 56, "delivery_ms": 253, "pod_ms": 545, "pull_ms": null, "total_ms": 798, "ctrd_base_kib": 448764, "ctrd_after_kib": 465496, "ctrd_delta_kib": 16732, "load_start": 6.23, "ts": "11:22:14", "load1": 7.1}
+11:22:17 ROW {"phase": "first", "opt": "o3", "size": "s", "run": 3, "build_ms": 49, "delivery_ms": 255, "pod_ms": 561, "pull_ms": null, "total_ms": 816, "ctrd_base_kib": 448768, "ctrd_after_kib": 465504, "ctrd_delta_kib": 16736, "load_start": 7.1, "ts": "11:22:17", "load1": 7.1}
+11:22:17 PHASE done first ['o3', 's', '3']
+11:22:17 PHASE incr ['o3', 's', '3'] load 7.095703125
+11:22:18 ROW {"phase": "incr", "opt": "o3", "size": "s", "run": 1, "build_ms": 86, "delivery_ms": 165, "pod_ms": 611, "pull_ms": null, "total_ms": 776, "ctrd_before_kib": 465504, "ctrd_after_kib": 465640, "ctrd_delta_kib": 136, "last_layer": "sha256:6d3aff8a7256", "load_start": 7.1, "ts": "11:22:18", "load1": 7.1}
+11:22:19 ROW {"phase": "incr", "opt": "o3", "size": "s", "run": 2, "build_ms": 60, "delivery_ms": 158, "pod_ms": 546, "pull_ms": null, "total_ms": 703, "ctrd_before_kib": 465640, "ctrd_after_kib": 465776, "ctrd_delta_kib": 136, "last_layer": "sha256:d6f9c6227b51", "load_start": 7.1, "ts": "11:22:19", "load1": 7.49}
+11:22:20 ROW {"phase": "incr", "opt": "o3", "size": "s", "run": 3, "build_ms": 49, "delivery_ms": 171, "pod_ms": 562, "pull_ms": null, "total_ms": 733, "ctrd_before_kib": 465772, "ctrd_after_kib": 465896, "ctrd_delta_kib": 124, "last_layer": "sha256:11c2282ae985", "load_start": 7.49, "ts": "11:22:20", "load1": 7.49}
+11:22:20 PHASE done incr ['o3', 's', '3']
+11:22:20 PHASE first ['o2', 's', '3'] load 7.48828125
+11:22:24 ROW {"phase": "first", "opt": "o2", "size": "s", "run": 1, "build_ms": 50, "delivery_ms": 242, "pod_ms": 715, "pull_ms": 136.0, "total_ms": 957, "ctrd_base_kib": 448852, "ctrd_after_kib": 465588, "ctrd_delta_kib": 16736, "load_start": 7.49, "layers_pushed": 4, "layers_existing": 0, "registry_kib": 6116, "ts": "11:22:24", "load1": 7.05}
+11:22:28 ROW {"phase": "first", "opt": "o2", "size": "s", "run": 2, "build_ms": 65, "delivery_ms": 164, "pod_ms": 981, "pull_ms": 202.0, "total_ms": 1145, "ctrd_base_kib": 448912, "ctrd_after_kib": 465648, "ctrd_delta_kib": 16736, "load_start": 7.05, "layers_pushed": 4, "layers_existing": 0, "registry_kib": 6116, "ts": "11:22:28", "load1": 7.05}
+11:22:33 ROW {"phase": "first", "opt": "o2", "size": "s", "run": 3, "build_ms": 57, "delivery_ms": 185, "pod_ms": 990, "pull_ms": 175.0, "total_ms": 1175, "ctrd_base_kib": 448976, "ctrd_after_kib": 465712, "ctrd_delta_kib": 16736, "load_start": 7.44, "layers_pushed": 4, "layers_existing": 0, "registry_kib": 6116, "ts": "11:22:33", "load1": 7.44}
+11:22:33 PHASE done first ['o2', 's', '3']
+11:22:33 PHASE incr ['o2', 's', '3'] load 7.44482421875
+11:22:34 ROW {"phase": "incr", "opt": "o2", "size": "s", "run": 1, "build_ms": 56, "delivery_ms": 115, "pod_ms": 676, "pull_ms": 47.0, "total_ms": 791, "ctrd_before_kib": 465712, "ctrd_after_kib": 465848, "ctrd_delta_kib": 136, "last_layer": "sha256:bcb9368c16f6", "load_start": 7.44, "layers_pushed": 2, "layers_existing": 2, "registry_delta_kib": 88, "ts": "11:22:34", "load1": 7.33}
+11:22:35 ROW {"phase": "incr", "opt": "o2", "size": "s", "run": 2, "build_ms": 55, "delivery_ms": 111, "pod_ms": 597, "pull_ms": 57.0, "total_ms": 709, "ctrd_before_kib": 465848, "ctrd_after_kib": 465984, "ctrd_delta_kib": 136, "last_layer": "sha256:5ea058cadcf2", "load_start": 7.33, "layers_pushed": 2, "layers_existing": 2, "registry_delta_kib": 88, "ts": "11:22:35", "load1": 7.33}
+11:22:37 ROW {"phase": "incr", "opt": "o2", "size": "s", "run": 3, "build_ms": 62, "delivery_ms": 124, "pod_ms": 613, "pull_ms": 41.0, "total_ms": 737, "ctrd_before_kib": 465984, "ctrd_after_kib": 466116, "ctrd_delta_kib": 132, "last_layer": "sha256:1e0584db11fb", "load_start": 7.33, "layers_pushed": 2, "layers_existing": 2, "registry_delta_kib": 88, "ts": "11:22:37", "load1": 7.33}
+11:22:37 PHASE done incr ['o2', 's', '3']
+11:22:37 PHASE first ['o3', 'm', '3'] load 7.3291015625
+11:22:43 ROW {"phase": "first", "opt": "o3", "size": "m", "run": 1, "build_ms": 66, "delivery_ms": 4095, "pod_ms": 559, "pull_ms": null, "total_ms": 4653, "ctrd_base_kib": 449008, "ctrd_after_kib": 930972, "ctrd_delta_kib": 481964, "load_start": 7.14, "ts": "11:22:43", "load1": 7.14}
+11:22:51 ROW {"phase": "first", "opt": "o3", "size": "m", "run": 2, "build_ms": 70, "delivery_ms": 3981, "pod_ms": 580, "pull_ms": null, "total_ms": 4561, "ctrd_base_kib": 448880, "ctrd_after_kib": 930848, "ctrd_delta_kib": 481968, "load_start": 6.89, "ts": "11:22:51", "load1": 6.82}
+11:22:57 ROW {"phase": "first", "opt": "o3", "size": "m", "run": 3, "build_ms": 60, "delivery_ms": 3709, "pod_ms": 612, "pull_ms": null, "total_ms": 4321, "ctrd_base_kib": 448888, "ctrd_after_kib": 930852, "ctrd_delta_kib": 481964, "load_start": 6.82, "ts": "11:22:57", "load1": 6.83}
+11:22:57 PHASE done first ['o3', 'm', '3']
+11:22:57 PHASE incr ['o3', 'm', '3'] load 6.8330078125
+11:23:01 ROW {"phase": "incr", "opt": "o3", "size": "m", "run": 1, "build_ms": 69, "delivery_ms": 2514, "pod_ms": 548, "pull_ms": null, "total_ms": 3062, "ctrd_before_kib": 930852, "ctrd_after_kib": 930984, "ctrd_delta_kib": 132, "last_layer": "sha256:5fa55738d3aa", "load_start": 6.83, "ts": "11:23:01", "load1": 6.53}
+11:23:04 ROW {"phase": "incr", "opt": "o3", "size": "m", "run": 2, "build_ms": 64, "delivery_ms": 2397, "pod_ms": 584, "pull_ms": null, "total_ms": 2981, "ctrd_before_kib": 930940, "ctrd_after_kib": 931032, "ctrd_delta_kib": 92, "last_layer": "sha256:838e1912bca3", "load_start": 6.53, "ts": "11:23:04", "load1": 6.4}
+11:23:07 ROW {"phase": "incr", "opt": "o3", "size": "m", "run": 3, "build_ms": 70, "delivery_ms": 2376, "pod_ms": 565, "pull_ms": null, "total_ms": 2940, "ctrd_before_kib": 931032, "ctrd_after_kib": 931172, "ctrd_delta_kib": 140, "last_layer": "sha256:a7886228a526", "load_start": 6.4, "ts": "11:23:07", "load1": 6.4}
+11:23:07 PHASE done incr ['o3', 'm', '3']
+11:23:07 PHASE first ['o2', 'm', '3'] load 6.4033203125
+11:23:16 ROW {"phase": "first", "opt": "o2", "size": "m", "run": 1, "build_ms": 59, "delivery_ms": 1773, "pod_ms": 2127, "pull_ms": 1589.0, "total_ms": 3899, "ctrd_base_kib": 448976, "ctrd_after_kib": 930948, "ctrd_delta_kib": 481972, "load_start": 5.97, "layers_pushed": 11, "layers_existing": 0, "registry_kib": 121144, "ts": "11:23:16", "load1": 5.65}
+11:23:24 ROW {"phase": "first", "opt": "o2", "size": "m", "run": 2, "build_ms": 73, "delivery_ms": 1801, "pod_ms": 2129, "pull_ms": 1589.0, "total_ms": 3930, "ctrd_base_kib": 449040, "ctrd_after_kib": 931004, "ctrd_delta_kib": 481964, "load_start": 5.44, "layers_pushed": 11, "layers_existing": 0, "registry_kib": 121144, "ts": "11:23:24", "load1": 5.16}
+11:23:31 ROW {"phase": "first", "opt": "o2", "size": "m", "run": 3, "build_ms": 64, "delivery_ms": 1755, "pod_ms": 2277, "pull_ms": 1672.0, "total_ms": 4031, "ctrd_base_kib": 449100, "ctrd_after_kib": 931064, "ctrd_delta_kib": 481964, "load_start": 5.16, "layers_pushed": 11, "layers_existing": 0, "registry_kib": 121144, "ts": "11:23:31", "load1": 5.79}
+11:23:31 PHASE done first ['o2', 'm', '3']
+11:23:31 PHASE incr ['o2', 'm', '3'] load 5.791015625
+11:23:34 ROW {"phase": "incr", "opt": "o2", "size": "m", "run": 1, "build_ms": 73, "delivery_ms": 1500, "pod_ms": 557, "pull_ms": 45.0, "total_ms": 2057, "ctrd_before_kib": 931064, "ctrd_after_kib": 931204, "ctrd_delta_kib": 140, "last_layer": "sha256:9ca54f36be33", "load_start": 5.79, "layers_pushed": 2, "layers_existing": 9, "registry_delta_kib": 92, "ts": "11:23:34", "load1": 5.65}
+11:23:37 ROW {"phase": "incr", "opt": "o2", "size": "m", "run": 2, "build_ms": 98, "delivery_ms": 1561, "pod_ms": 590, "pull_ms": 33.0, "total_ms": 2151, "ctrd_before_kib": 931204, "ctrd_after_kib": 931292, "ctrd_delta_kib": 88, "last_layer": "sha256:868cead78a7d", "load_start": 5.65, "layers_pushed": 2, "layers_existing": 9, "registry_delta_kib": 92, "ts": "11:23:37", "load1": 5.65}
+11:23:39 ROW {"phase": "incr", "opt": "o2", "size": "m", "run": 3, "build_ms": 66, "delivery_ms": 1521, "pod_ms": 634, "pull_ms": 59.0, "total_ms": 2155, "ctrd_before_kib": 931292, "ctrd_after_kib": 931384, "ctrd_delta_kib": 92, "last_layer": "sha256:b5b939b5389e", "load_start": 5.65, "layers_pushed": 2, "layers_existing": 9, "registry_delta_kib": 88, "ts": "11:23:39", "load1": 5.44}
+11:23:39 PHASE done incr ['o2', 'm', '3']
+11:23:39 PHASE first ['o3', 'l', '3'] load 5.43505859375
+11:23:56 ROW {"phase": "first", "opt": "o3", "size": "l", "run": 1, "build_ms": 94, "delivery_ms": 13952, "pod_ms": 678, "pull_ms": null, "total_ms": 14630, "ctrd_base_kib": 449136, "ctrd_after_kib": 2433892, "ctrd_delta_kib": 1984756, "load_start": 5.44, "ts": "11:23:56", "load1": 5.33}
+11:24:14 ROW {"phase": "first", "opt": "o3", "size": "l", "run": 2, "build_ms": 102, "delivery_ms": 14103, "pod_ms": 733, "pull_ms": null, "total_ms": 14836, "ctrd_base_kib": 449004, "ctrd_after_kib": 2433892, "ctrd_delta_kib": 1984888, "load_start": 5.31, "ts": "11:24:14", "load1": 4.95}
+11:24:31 ROW {"phase": "first", "opt": "o3", "size": "l", "run": 3, "build_ms": 100, "delivery_ms": 14236, "pod_ms": 580, "pull_ms": null, "total_ms": 14815, "ctrd_base_kib": 449012, "ctrd_after_kib": 2433900, "ctrd_delta_kib": 1984888, "load_start": 4.95, "ts": "11:24:31", "load1": 4.8}
+11:24:31 PHASE done first ['o3', 'l', '3']
+11:24:31 PHASE incr ['o3', 'l', '3'] load 4.79833984375
+11:24:41 ROW {"phase": "incr", "opt": "o3", "size": "l", "run": 1, "build_ms": 109, "delivery_ms": 8397, "pod_ms": 540, "pull_ms": null, "total_ms": 8937, "ctrd_before_kib": 2433900, "ctrd_after_kib": 2433988, "ctrd_delta_kib": 88, "last_layer": "sha256:2f88a0f46028", "load_start": 4.8, "ts": "11:24:41", "load1": 5.3}
+11:24:50 ROW {"phase": "incr", "opt": "o3", "size": "l", "run": 2, "build_ms": 95, "delivery_ms": 7878, "pod_ms": 969, "pull_ms": null, "total_ms": 8847, "ctrd_before_kib": 2433988, "ctrd_after_kib": 2433988, "ctrd_delta_kib": 0, "last_layer": "sha256:692bfb1b386a", "load_start": 5.3, "ts": "11:24:50", "load1": 5.55}
+11:25:00 ROW {"phase": "incr", "opt": "o3", "size": "l", "run": 3, "build_ms": 102, "delivery_ms": 8639, "pod_ms": 583, "pull_ms": null, "total_ms": 9222, "ctrd_before_kib": 2433988, "ctrd_after_kib": 2434076, "ctrd_delta_kib": 88, "last_layer": "sha256:7229a0f2f57e", "load_start": 5.55, "ts": "11:25:00", "load1": 5.43}
+11:25:00 PHASE done incr ['o3', 'l', '3']
+11:25:00 PHASE first ['o2', 'l', '3'] load 5.42919921875
+11:25:18 ROW {"phase": "first", "opt": "o2", "size": "l", "run": 1, "build_ms": 147, "delivery_ms": 5812, "pod_ms": 7301, "pull_ms": 6438.0, "total_ms": 13113, "ctrd_base_kib": 449096, "ctrd_after_kib": 2433984, "ctrd_delta_kib": 1984888, "load_start": 5.15, "layers_pushed": 10, "layers_existing": 0, "registry_kib": 482884, "ts": "11:25:18", "load1": 5.3}
+11:25:34 ROW {"phase": "first", "opt": "o2", "size": "l", "run": 2, "build_ms": 102, "delivery_ms": 5538, "pod_ms": 7197, "pull_ms": 6284.0, "total_ms": 12735, "ctrd_base_kib": 449156, "ctrd_after_kib": 2434048, "ctrd_delta_kib": 1984892, "load_start": 5.36, "layers_pushed": 10, "layers_existing": 0, "registry_kib": 482884, "ts": "11:25:34", "load1": 4.82}
+11:25:52 ROW {"phase": "first", "opt": "o2", "size": "l", "run": 3, "build_ms": 99, "delivery_ms": 6103, "pod_ms": 8966, "pull_ms": 8363.0, "total_ms": 15069, "ctrd_base_kib": 449220, "ctrd_after_kib": 2433972, "ctrd_delta_kib": 1984752, "load_start": 4.82, "layers_pushed": 10, "layers_existing": 0, "registry_kib": 482884, "ts": "11:25:52", "load1": 4.83}
+11:25:53 PHASE done first ['o2', 'l', '3']
+11:25:53 PHASE incr ['o2', 'l', '3'] load 4.826171875
+11:25:59 ROW {"phase": "incr", "opt": "o2", "size": "l", "run": 1, "build_ms": 255, "delivery_ms": 4859, "pod_ms": 706, "pull_ms": 76.0, "total_ms": 5565, "ctrd_before_kib": 2433972, "ctrd_after_kib": 2434064, "ctrd_delta_kib": 92, "last_layer": "sha256:7bdd04725cd8", "load_start": 4.83, "layers_pushed": 2, "layers_existing": 8, "registry_delta_kib": 92, "ts": "11:25:59", "load1": 5.09}
+11:26:05 ROW {"phase": "incr", "opt": "o2", "size": "l", "run": 2, "build_ms": 95, "delivery_ms": 4919, "pod_ms": 648, "pull_ms": 64.0, "total_ms": 5567, "ctrd_before_kib": 2434068, "ctrd_after_kib": 2434164, "ctrd_delta_kib": 96, "last_layer": "sha256:229f4f3fdc64", "load_start": 5.09, "layers_pushed": 2, "layers_existing": 8, "registry_delta_kib": 92, "ts": "11:26:05", "load1": 5.0}
+11:26:11 ROW {"phase": "incr", "opt": "o2", "size": "l", "run": 3, "build_ms": 95, "delivery_ms": 4771, "pod_ms": 593, "pull_ms": 40.0, "total_ms": 5364, "ctrd_before_kib": 2434164, "ctrd_after_kib": 2434260, "ctrd_delta_kib": 96, "last_layer": "sha256:fccb05138529", "load_start": 5.0, "layers_pushed": 2, "layers_existing": 8, "registry_delta_kib": 92, "ts": "11:26:11", "load1": 5.56}
+11:26:11 PHASE done incr ['o2', 'l', '3']
+11:26:12 PHASE split_o3 ['s'] load 5.5595703125
+11:26:16 ROW {"phase": "split_o3", "opt": "o3", "size": "s", "run": 1, "save_ms": 66, "import_ms": 240, "import_nounpack_ms": 150, "tar_bytes": 6078976, "ts": "11:26:16", "load1": 5.35}
+11:26:19 ROW {"phase": "split_o3", "opt": "o3", "size": "s", "run": 2, "save_ms": 69, "import_ms": 220, "import_nounpack_ms": 185, "tar_bytes": 6078976, "ts": "11:26:19", "load1": 5.25}
+11:26:22 ROW {"phase": "split_o3", "opt": "o3", "size": "s", "run": 3, "save_ms": 77, "import_ms": 257, "import_nounpack_ms": 149, "tar_bytes": 6078976, "ts": "11:26:22", "load1": 5.25}
+11:26:23 PHASE done split_o3 ['s']
+11:26:24 PHASE split_o2 ['s'] load 5.24560546875
+11:26:26 ROW {"phase": "split_o2", "opt": "o2", "size": "s", "run": 1, "push_ms": 229, "pull_ms": 206, "layers_pushed": 4, "ts": "11:26:26", "load1": 5.39}
+11:26:30 ROW {"phase": "split_o2", "opt": "o2", "size": "s", "run": 2, "push_ms": 231, "pull_ms": 243, "layers_pushed": 4, "ts": "11:26:30", "load1": 5.67}
+11:26:34 ROW {"phase": "split_o2", "opt": "o2", "size": "s", "run": 3, "push_ms": 189, "pull_ms": 200, "layers_pushed": 4, "ts": "11:26:34", "load1": 5.67}
+11:26:35 PHASE done split_o2 ['s']
+11:26:35 PHASE split_o3 ['m'] load 5.70068359375
+11:26:43 ROW {"phase": "split_o3", "opt": "o3", "size": "m", "run": 1, "save_ms": 2064, "import_ms": 2507, "import_nounpack_ms": 1065, "tar_bytes": 123746304, "ts": "11:26:43", "load1": 5.64}
+11:26:52 ROW {"phase": "split_o3", "opt": "o3", "size": "m", "run": 2, "save_ms": 1641, "import_ms": 3209, "import_nounpack_ms": 1944, "tar_bytes": 123746304, "ts": "11:26:52", "load1": 5.97}
+11:27:02 ROW {"phase": "split_o3", "opt": "o3", "size": "m", "run": 3, "save_ms": 1838, "import_ms": 3453, "import_nounpack_ms": 1030, "tar_bytes": 123746304, "ts": "11:27:02", "load1": 10.57}
+11:27:03 PHASE done split_o3 ['m']
+11:27:03 PHASE split_o2 ['m'] load 10.57080078125
+11:27:11 ROW {"phase": "split_o2", "opt": "o2", "size": "m", "run": 1, "push_ms": 1996, "pull_ms": 2490, "layers_pushed": 11, "ts": "11:27:11", "load1": 9.88}
+11:27:18 ROW {"phase": "split_o2", "opt": "o2", "size": "m", "run": 2, "push_ms": 1839, "pull_ms": 2169, "layers_pushed": 11, "ts": "11:27:18", "load1": 9.57}
+11:27:26 ROW {"phase": "split_o2", "opt": "o2", "size": "m", "run": 3, "push_ms": 1761, "pull_ms": 2193, "layers_pushed": 11, "ts": "11:27:26", "load1": 8.55}
+11:27:28 PHASE done split_o2 ['m']
+11:27:28 PHASE split_o3 ['l'] load 8.55224609375
+11:27:57 ROW {"phase": "split_o3", "opt": "o3", "size": "l", "run": 1, "save_ms": 6425, "import_ms": 14513, "import_nounpack_ms": 4497, "tar_bytes": 494189056, "ts": "11:27:57", "load1": 7.59}
+11:28:35 ROW {"phase": "split_o3", "opt": "o3", "size": "l", "run": 2, "save_ms": 7035, "import_ms": 22203, "import_nounpack_ms": 5072, "tar_bytes": 494189056, "ts": "11:28:35", "load1": 12.68}
+11:29:04 ROW {"phase": "split_o3", "opt": "o3", "size": "l", "run": 3, "save_ms": 6537, "import_ms": 14275, "import_nounpack_ms": 4496, "tar_bytes": 494189056, "ts": "11:29:04", "load1": 10.3}
+11:29:06 PHASE done split_o3 ['l']
+11:29:06 PHASE split_o2 ['l'] load 10.29931640625
+11:29:28 ROW {"phase": "split_o2", "opt": "o2", "size": "l", "run": 1, "push_ms": 6526, "pull_ms": 13080, "layers_pushed": 10, "ts": "11:29:28", "load1": 13.37}
+11:29:47 ROW {"phase": "split_o2", "opt": "o2", "size": "l", "run": 2, "push_ms": 7040, "pull_ms": 9155, "layers_pushed": 10, "ts": "11:29:47", "load1": 12.02}
+11:30:07 ROW {"phase": "split_o2", "opt": "o2", "size": "l", "run": 3, "push_ms": 6760, "pull_ms": 9266, "layers_pushed": 10, "ts": "11:30:07", "load1": 11.23}
+11:30:09 PHASE done split_o2 ['l']
+11:30:10 PHASE raw_o2 ['m', '2'] load 12.40966796875
+11:30:34 ROW {"phase": "raw_o2", "opt": "o2raw", "size": "m", "run": 1, "push_raw_ms": 4772, "pull_raw_ms": 3766, "registry_raw_kib": 125436, "push_gz_skopeo_ms": 5500, "pull_gz_ms": 2640, "registry_gz_kib": 125436, "ts": "11:30:34", "load1": 11.97}
+11:30:53 ROW {"phase": "raw_o2", "opt": "o2raw", "size": "m", "run": 2, "push_raw_ms": 3631, "pull_raw_ms": 1955, "registry_raw_kib": 125436, "push_gz_skopeo_ms": 3453, "pull_gz_ms": 1996, "registry_gz_kib": 125436, "ts": "11:30:53", "load1": 11.13}
+11:30:54 PHASE done raw_o2 ['m', '2']
+11:30:54 PHASE raw_o2 ['l', '2'] load 10.5556640625
+11:31:43 ROW {"phase": "raw_o2", "opt": "o2raw", "size": "l", "run": 1, "push_raw_ms": 13716, "pull_raw_ms": 7387, "registry_raw_kib": 498412, "push_gz_skopeo_ms": 14937, "pull_gz_ms": 8060, "registry_gz_kib": 498412, "ts": "11:31:43", "load1": 11.53}
+11:32:41 ROW {"phase": "raw_o2", "opt": "o2raw", "size": "l", "run": 2, "push_raw_ms": 15122, "pull_raw_ms": 7470, "registry_raw_kib": 498412, "push_gz_skopeo_ms": 16385, "pull_gz_ms": 11247, "registry_gz_kib": 498412, "ts": "11:32:41", "load1": 12.44}
+11:32:43 PHASE done raw_o2 ['l', '2']
+11:36:07 podlat kiri-k8s 1 740 load 26.1171875
+11:36:09 podlat kiri-k8s 2 584 load 24.826171875
+11:36:11 podlat kiri-k8s 3 647 load 24.826171875
+11:36:12 podlat kiri-k8s 4 686 load 24.826171875
+11:36:14 podlat kiri-k8s 5 640 load 23.478515625
+11:36:16 podlat kiri-k8s 6 635 load 23.478515625
+11:36:18 podlat kiri-k8s 7 687 load 23.478515625
+11:36:19 podlat kiri-k8s 8 697 load 22.23876953125
+11:36:21 podlat kiri-k8s 9 600 load 22.23876953125
+11:36:23 podlat kiri-k8s 10 614 load 22.23876953125
+11:45:47 podlat o1-docker 1 521 load 18.47412109375
+11:45:48 podlat o1-docker 2 452 load 18.47412109375
+11:45:50 podlat o1-docker 3 451 load 17.87548828125
+11:45:51 podlat o1-docker 4 461 load 17.87548828125
+11:45:53 podlat o1-docker 5 563 load 17.87548828125
+11:45:54 podlat o1-docker 6 486 load 17.16455078125
+11:45:56 podlat o1-docker 7 458 load 17.16455078125
+11:45:58 podlat o1-docker 8 875 load 17.16455078125
+11:45:59 podlat o1-docker 9 457 load 16.1904296875
+11:46:01 podlat o1-docker 10 737 load 16.1904296875
+11:46:04 o1 pod s bench-s:v0 486 load 16.1904296875
+11:46:05 o1 pod s bench-s:o3f3 525 load 16.6552734375
+11:46:07 o1 pod s bench-s:o2f3 456 load 16.6552734375
+11:46:09 o1 pod m bench-m:v0 578 load 16.6552734375
+11:46:10 o1 pod m bench-m:o3f3 448 load 15.8818359375
+11:46:12 o1 pod m bench-m:o2f3 471 load 15.8818359375
+11:46:14 o1 pod l bench-l:v0 941 load 15.8818359375
+11:46:15 o1 pod l bench-l:o3f3 556 load 15.09033203125
+11:46:17 o1 pod l bench-l:o2f3 503 load 15.09033203125
+11:49:20 raw prep m save 2323 gunzip+verify 1406 raw MB 328 gz MB 117
+11:49:40 ROW {"phase": "raw_o2_api", "opt": "o2raw", "size": "m", "run": 1, "save_ms": 2323, "gunzip_ms": 1406, "raw_bytes": 343949312, "gz_bytes": 123727596, "push_raw_ms": 3822, "pull_raw_ms": 3510, "registry_raw_kib": 336200, "ctrd_delta_raw_kib": 696928, "push_gz_ms": 1192, "pull_gz_ms": 2723, "registry_gz_kib": 121144, "ctrd_delta_gz_kib": 481860, "ts": "11:49:40", "load1": 13.67}
+11:50:09 ROW {"phase": "raw_o2_api", "opt": "o2raw", "size": "m", "run": 2, "save_ms": 2323, "gunzip_ms": 1406, "raw_bytes": 343949312, "gz_bytes": 123727596, "push_raw_ms": 1666, "pull_raw_ms": 3741, "registry_raw_kib": 336200, "ctrd_delta_raw_kib": 696776, "push_gz_ms": 2215, "pull_gz_ms": 6743, "registry_gz_kib": 121144, "ctrd_delta_gz_kib": 481864, "ts": "11:50:09", "load1": 23.12}
+11:50:49 raw prep l save 18237 gunzip+verify 16446 raw MB 1396 gz MB 471
+11:52:04 ROW {"phase": "raw_o2_api", "opt": "o2raw", "size": "l", "run": 1, "save_ms": 18237, "gunzip_ms": 16446, "raw_bytes": 1464112128, "gz_bytes": 494171272, "push_raw_ms": 16362, "pull_raw_ms": 16392, "registry_raw_kib": 1430088, "ctrd_delta_raw_kib": 2931996, "push_gz_ms": 4127, "pull_gz_ms": 14283, "registry_gz_kib": 482884, "ctrd_delta_gz_kib": 1984632, "ts": "11:52:04", "load1": 25.81}
+11:52:48 ROW {"phase": "raw_o2_api", "opt": "o2raw", "size": "l", "run": 2, "save_ms": 18237, "gunzip_ms": 16446, "raw_bytes": 1464112128, "gz_bytes": 494171272, "push_raw_ms": 6607, "pull_raw_ms": 9895, "registry_raw_kib": 1430088, "ctrd_delta_raw_kib": 2931988, "push_gz_ms": 3243, "pull_gz_ms": 12489, "registry_gz_kib": 482884, "ctrd_delta_gz_kib": 1984692, "ts": "11:52:48", "load1": 22.56}

@@ -1,0 +1,6 @@
+waiting for the node…
+kubectl context `kiri` written to ~/.kube/config
+Kubernetes is ready in 9 s, API on 127.0.0.1:6443: kubectl --context kiri get nodes
+real 8.82
+user 0.00
+sys 0.00

@@ -1,0 +1,19 @@
+{
+ "kiri_store_size_bytes": {
+  "s": 6076183,
+  "m": 171707051,
+  "l": 717627769
+ },
+ "docker_save_tar_bytes": {
+  "s": 6078976,
+  "m": 123746304,
+  "l": 494189056
+ },
+ "layers": {
+  "s": 3,
+  "m": 10,
+  "l": 9
+ },
+ "kiri_storage_status_1153": "Location         ~/Library/Application Support/Kiri (default, APFS)\nDisk limit       64 GB\nUsed in VM       10.3 GB\nTaken on macOS   36.5 GB   26.2 GB reclaimable\n",
+ "data_img_allocated_bytes_1153": 36535341056
+}

@@ -1,0 +1,2 @@
+{"phase": "first", "opt": "o3", "size": "s", "run": 1, "build_ms": 49, "delivery_ms": 252, "pod_ms": 615, "pull_ms": null, "total_ms": 866, "ctrd_base_kib": 448740, "ctrd_after_kib": 465472, "ctrd_delta_kib": 16732, "load_start": 6.81, "ts": "11:22:01", "load1": 6.81}
+{"phase": "first", "opt": "o3", "size": "s", "run": 2, "build_ms": 52, "delivery_ms": 229, "pod_ms": 553, "pull_ms": null, "total_ms": 782, "ctrd_base_kib": 448744, "ctrd_after_kib": 465480, "ctrd_delta_kib": 16736, "load_start": 6.81, "ts": "11:22:04", "load1": 6.43}

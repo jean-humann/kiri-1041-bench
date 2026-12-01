@@ -1,0 +1,19 @@
+listening /shim/docker.sock
+== start 11:44:49 load { 11.45 13.50 12.27 }
+84689bda02a75cec4719d3f80fadcca19ba4500cdd9ff689dee77661637aaa77
+node Ready after 7.118320000 s
+pod/b-o1-s created
+pod/b-o1-s condition met
+pod wait rc=0 after .512762000 s
+NAME     READY   STATUS    RESTARTS   AGE   IP          NODE    NOMINATED NODE   READINESS GATES
+b-o1-s   1/1     Running   0          0s    10.88.0.2   kb-o1   <none>           <none>
+Scheduled|Successfully assigned default/b-o1-s to kb-o1
+Pulled|Container image "bench-s:v0" already present on machine and can be accessed by the pod
+Created|Container created
+Started|Container started
+# Kubernetes-managed hosts file.
+127.0.0.1	localhost
+::1	localhost ip6-localhost ip6-loopback
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+2: eth0    inet 10.88.0.2/24 brd 10.88.0.255 scope global eth0\       valid_lft forever preferred_lft forever
+== k3s state running 0 11:45:00

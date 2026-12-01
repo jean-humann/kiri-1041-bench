@@ -1,0 +1,2 @@
+{"tag": "kiri-k8s", "n": 10, "wall_ms": [740, 584, 647, 686, 640, 635, 687, 697, 600, 614], "median_ms": 644, "p90_ms": 697, "kubectl_overhead_ms": [242, 202, 355, 302, 328], "kubectl_overhead_median_ms": 302, "load1": 22.05908203125}
+{"tag": "o1-docker", "n": 10, "wall_ms": [521, 452, 451, 461, 563, 486, 458, 875, 457, 737], "median_ms": 473, "p90_ms": 737, "kubectl_overhead_ms": [126, 119, 136, 185, 125], "kubectl_overhead_median_ms": 126, "load1": 16.1904296875}

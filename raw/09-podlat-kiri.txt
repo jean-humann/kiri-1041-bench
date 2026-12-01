@@ -1,0 +1,3 @@
+11:36:21 podlat kiri-k8s 9 600 load 22.23876953125
+11:36:23 podlat kiri-k8s 10 614 load 22.23876953125
+{"tag": "kiri-k8s", "n": 10, "wall_ms": [740, 584, 647, 686, 640, 635, 687, 697, 600, 614], "median_ms": 644, "p90_ms": 697, "kubectl_overhead_ms": [242, 202, 355, 302, 328], "kubectl_overhead_median_ms": 302, "load1": 22.05908203125}

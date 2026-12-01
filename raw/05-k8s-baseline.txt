@@ -1,0 +1,19 @@
+== 11:15:46 load { 5.92 6.12 6.88 }
+docker.io/rancher/klipper-helm:v0.13.3-build20260727
+docker.io/rancher/klipper-helm@sha256:5425a2b4613d2458dbdff99218e8d487ebb59c20e7a941f061c0777070f0aac1
+docker.io/rancher/local-path-provisioner:v0.0.37
+docker.io/rancher/local-path-provisioner@sha256:e757967a5ec338f6a9b371c5a9688bedaa8c3578ea3dd4db329ea0084be0a86f
+docker.io/rancher/mirrored-coredns-coredns:1.14.7
+docker.io/rancher/mirrored-coredns-coredns@sha256:7efd3c635b03efd68c4e8398fc45f0d993d0e9ab016f72c1cefb0fd6d01aa286
+docker.io/rancher/mirrored-metrics-server:v0.9.0
+docker.io/rancher/mirrored-metrics-server@sha256:d9862115e7c7881280d3d75ca26bda8ffc0fc213315979575bf23ce9826205c0
+docker.io/rancher/mirrored-pause:3.10.2
+docker.io/rancher/mirrored-pause@sha256:f548e0e8e3dc1896ca956272154dde3314e8cc4fde0a57577ee9fa1c63f5baf4
+== du
+521020	/var/lib/rancher/k3s/agent/containerd
+  Version:  v2.3.4-k3s1
+  Go version: go1.26.8
+  Version:  v2.3.4-k3s1
+config.toml
+ls: cannot access '/var/lib/rancher/k3s/agent/etc/containerd/certs.d': No such file or directory
+cat: /etc/rancher/k3s/registries.yaml: No such file or directory

@@ -1,0 +1,37 @@
+{
+ "run_rm": {
+  "cmd": "docker --context kiri run --rm bench-s:v0 true",
+  "times_ms": [
+   223,
+   426,
+   423,
+   457,
+   524,
+   450,
+   374,
+   255,
+   326,
+   293
+  ],
+  "median_ms": 398,
+  "p90_ms": 457
+ },
+ "run_d": {
+  "cmd": "docker --context kiri run -d --name kb-lat-d bench-s:v0 sleep 60",
+  "times_ms": [
+   428,
+   375,
+   311,
+   352,
+   706,
+   268,
+   708,
+   631,
+   339,
+   416
+  ],
+  "median_ms": 395,
+  "p90_ms": 706
+ },
+ "load1": 29.5126953125
+}

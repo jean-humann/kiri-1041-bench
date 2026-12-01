@@ -1,0 +1,10 @@
+default/b-lat-kiri-k8s-1 824.2856ms
+default/b-lat-kiri-k8s-2 1.483104018s
+default/b-lat-kiri-k8s-3 1.182791019s
+default/b-lat-kiri-k8s-4 949.323478ms
+default/b-lat-kiri-k8s-5 645.208854ms
+default/b-lat-kiri-k8s-6 1.354770896s
+default/b-lat-kiri-k8s-7 1.105831397s
+default/b-lat-kiri-k8s-8 986.828565ms
+default/b-lat-kiri-k8s-9 599.06844ms
+default/b-lat-kiri-k8s-10 1.339675358s

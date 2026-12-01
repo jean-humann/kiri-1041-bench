@@ -1,0 +1,20 @@
+== 11:37:26 load { 29.79 19.28 12.65 }
+state.pid                    rc=0 9725 
+net=container:               rc=0 1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever 1: lo    inet6 ::1/128 scope host \       valid_lft forever preferred_lft forever 2: eth0    inet 172.17.0.3/16 scope global eth0\   
+ipc=container:               rc=0  
+pid=container:               rc=0 PID   USER     TIME  COMMAND     1 root      0:00 sleep 600     2 root      0:00 ps 
+ipc=shareable                rc=0  
+net=none                     rc=0  
+cgroup-parent                rc=0 0::/ 
+cgroup-parent.slice          rc=0 0::/ 
+oom-score-adj                rc=0 0 
+security-opt                 rc=0 WARNING: seccomp=unconfined lifts the default syscall filter, but Kiri keeps its host boundary: io_uring and vsock sockets stay blocked 
+label io.kubernetes          rc=0  
+stats --no-stream            rc=0 kb-o1-sb 0.00% 168KiB / 8GiB 
+API /containers/id/stats     rc=0  
+events (2s)                  rc=124 2026-11-30T11:37:27.002837000+01:00 container start 1f9192982979914ad0c988270409754d4a9281c22ba424e35b325badfff8d111 (image=alpine:3.21, name=kb-o1-sb) 2026-11-30T11:37:27.081458000+01:00 container exec_create: timeout -
+info.CgroupDriver            rc=0 cgroupfs 2 
+exec in sandbox              rc=0 0::/ 
+inspect HostConfig           rc=0   bridge 
+docker.sock in ctr           rc=0 srw-rw----    1 root     root             0 Jan  1  1970 /var/run/docker.sock 	-z	Zero-I/O mode (scanning) 
+== done 11:37:31

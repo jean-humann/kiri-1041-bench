@@ -1,0 +1,15 @@
+== build S 11:14:43 load: { 5.26 6.06 6.92 }
+sha256:07e919200b42ddd588dfb79ec3701583a72cd06ccfd8a268d438112b1e1ea01a
+real 0.18
+user 0.00
+sys 0.00
+== build M 11:14:43 load: { 5.26 6.06 6.92 }
+sha256:3bb677b5a936de090df9c786b4ffd4a70faeb7c66ba6f6732160af0e76e93b13
+real 2.81
+user 0.00
+sys 0.00
+== build L 11:14:46 load: { 5.08 6.01 6.90 }
+sha256:82ba5c42aadad8d0d6e52adbe9143a202ed83c8b5e5605255f05cc3258533280
+real 15.67
+user 0.00
+sys 0.00

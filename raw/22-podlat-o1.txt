@@ -1,0 +1,1 @@
+{"tag": "o1-docker", "n": 10, "wall_ms": [521, 452, 451, 461, 563, 486, 458, 875, 457, 737], "median_ms": 473, "p90_ms": 737, "kubectl_overhead_ms": [126, 119, 136, 185, 125], "kubectl_overhead_median_ms": 126, "load1": 16.1904296875}

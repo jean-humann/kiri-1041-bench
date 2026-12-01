@@ -1,0 +1,54 @@
+== raw-bench-l
+{"errors":[{"code":"NAME_UNKNOWN","message":"repository name not known to registry","detail":{"name":"raw-bench-l"}}]}
+
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json,sys;print(json.load(sys.stdin)["tags"][-1])
+                          ~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'tags'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json,sys;m=json.load(sys.stdin);print(m.get("mediaType"));[print(l["mediaType"],l["size"]) for l in m["layers"][-3:]];print("total",sum(l["size"] for l in m["layers"]))
+                      ~~~~~~~~~^^^^^^^^^^^
+  File ".../lib/python3.13/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File ".../lib/python3.13/json/__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File ".../lib/python3.13/json/decoder.py", line 348, in decode
+    raise JSONDecodeError("Extra data", s, end)
+json.decoder.JSONDecodeError: Extra data: line 1 column 5 (char 4)
+== gz-bench-l
+{"name":"gz-bench-l","tags":["o2f3"]}
+
+application/vnd.docker.distribution.manifest.v2+json
+application/vnd.docker.image.rootfs.diff.tar.gzip 268
+application/vnd.docker.image.rootfs.diff.tar.gzip 95761458
+application/vnd.docker.image.rootfs.diff.tar.gzip 162
+total 510067009
+== raw-bench-m
+{"errors":[{"code":"NAME_UNKNOWN","message":"repository name not known to registry","detail":{"name":"raw-bench-m"}}]}
+
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json,sys;print(json.load(sys.stdin)["tags"][-1])
+                          ~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'tags'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json,sys;m=json.load(sys.stdin);print(m.get("mediaType"));[print(l["mediaType"],l["size"]) for l in m["layers"][-3:]];print("total",sum(l["size"] for l in m["layers"]))
+                      ~~~~~~~~~^^^^^^^^^^^
+  File ".../lib/python3.13/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File ".../lib/python3.13/json/__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File ".../lib/python3.13/json/decoder.py", line 348, in decode
+    raise JSONDecodeError("Extra data", s, end)
+json.decoder.JSONDecodeError: Extra data: line 1 column 5 (char 4)

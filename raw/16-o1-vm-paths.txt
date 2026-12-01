@@ -1,0 +1,3 @@
+drwxr-xr-x    3 root     root            60 Nov 30 10:39 /h/kubelet
+drwxr-xr-x    2 root     root            40 Nov 30 10:39 /h/kubelet/pods/ae062d29-c83e-4ba9-88d3-5fb25bb1139a/etc-hosts
+drwxr-xr-x    2 root     root            40 Nov 30 10:39 /h/kubelet/pods/ae062d29-c83e-4ba9-88d3-5fb25bb1139a/volumes/kubernetes.io~projected/kube-api-access-6l4vx

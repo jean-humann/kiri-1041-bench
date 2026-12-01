@@ -1,0 +1,3 @@
+{'SizeRw': '<absent>', 'SizeRootFs': '<absent>'}
+list size=1: [{'SizeRw': '<absent>', 'SizeRootFs': '<absent>'}]
+kiri-k8s 0B
